@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contenidos del Semestre</title>
+    <link rel="stylesheet" href="ESTILOS WIKI.css">
+</head>
+	<style>
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap');
+</style>
+	
+
+<body>
+
+    <header class="header">
+        <div class="Logo">
+            <img src="Logo.png" alt="Logo UVM" width="120px"> 
+        </div>
+        
+        <div class="elementos-menu">    
+            <div class="barra"> <nav class="navegacion">
+                    <ul class="lista">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="#">Menú general</a></li>
+                        
+                        <li class="dropdown">
+                            <button class="dropbtn" id="btn-semestres">Semestres</button>
+                            <ul class="dropdown-content" id="menu-semestres">
+                                <li><a href="Pantalla Menu.html">Asignaturas</a></li>
+                                <li><a href="Contenidos Semestre.html">Temas</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <div class="menu"> 
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+                </svg>
+            </div>
+
+            <div class="perfil">
+                <a href="Perfil.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30px" height="30" fill="currentColor" class="bi bi-person-circle" viewBox="0 0 16 16">
+                    <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+                    <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+                 </svg>
+                 </a>
+           </div> 
+        </div>
+    </header>
+
+<main class="TODOOOO">
+    <h1>Menú</h1>
+	
+	<button class="dropbtnpar" onclick="toggleMaterias('sem1')" style="width: 700px; height: 40px;">Semestre 1</button>
+	<div id="sem1" class="materias">
+
+   <div class="materia-card">
+    <img src= "Diseno UX.jpg" alt="UX/UI" class="materia-img">
+    <div class="materia-info">
+        <h2>Introducción a UX/UI</h2>
+        <p>Unidad 1 • Diseño Interactivo</p>
+    </div>
+</div>
+
+<div class="materia-card">
+    <img src= "dibujo.jpg" alt="Dibujo" class="materia-img">
+    <div class="materia-info">
+        <h2>Dibujo</h2>
+        <p>Unidad 2 • Iniciación al dibujo</p>
+    </div>
+</div>
+
+<div class="materia-card">
+    <img src= "animacion.jpg" alt="Animación" class="materia-img">
+    <div class="materia-info">
+        <h2>Animación</h2>
+        <p>Unidad 3 • Arte Digital</p>
+    </div>
+</div>
+
+</div>
+<button class="dropbtnpar" onclick="toggleMaterias('sem2')" style="width: 700px; height: 40px;">Semestre 2</button>
+	<div id="sem2" class="materias">
+
+    <div class="materia-card">
+        <img src= "teoria del color.jpg" alt="Color" class="materia-img">
+        <div class="materia-info">
+            <h2>Teoría del Color</h2>
+            <p>Unidad 1 • Fundamentos</p>
+        </div>
+    </div>
+
+    <div class="materia-card">
+        <img src= "modelado.jpg" alt="Modelado" class="materia-img">
+        <div class="materia-info">
+            <h2>Modelado 3D</h2>
+            <p>Unidad 2 • Herramientas 3D</p>
+        </div>
+    </div>
+
+    <div class="materia-card">
+        <img src= "fotografia.jpeg" alt="Fotografía" class="materia-img">
+        <div class="materia-info">
+            <h2>Fotografía</h2>
+            <p>Unidad 3 • Composición</p>
+        </div>
+    </div>
+
+</div>
+<button class="dropbtnpar" onclick="toggleMaterias('sem3')" style="width: 700px; height: 40px;">Semestre 3</button>
+	
+	<div id="sem3" class="materias">
+
+    <div class="materia-card">
+        <img src="ilustracion.jpg" alt="Ilustracion" class="materia-img">
+        <div class="materia-info">
+            <h2>Ilustración Digital</h2>
+            <p>Unidad 1 • Técnicas digitales</p>
+        </div>
+    </div>
+
+    <div class="materia-card">
+        <img src="ediciondigital.jpg" alt="Ediciondigital" class="materia-img">
+        <div class="materia-info">
+            <h2>Edición Digital</h2>
+            <p>Unidad 2 • Photoshop y retoque</p>
+        </div>
+    </div>
+
+    <div class="materia-card">
+        <img src= "Guion .jpeg" alt="guion" class="materia-img">
+        <div class="materia-info">
+            <h2>Guion y Narrativa</h2>
+            <p>Unidad 3 • Construcción narrativa</p>
+        </div>
+    </div>
+
+</div>
+<button class="dropbtnpar" onclick="toggleMaterias('sem4')" style="width: 700px; height: 40px;">Semestre 4</button>
+	
+	<div id="sem4" class="materias">
+
+    <div class="materia-card">
+        <img src="animacion2d.jpg" alt="Animacion2d" class="materia-img">
+        <div class="materia-info">
+            <h2>Animación 2D</h2>
+            <p>Unidad 1 • Técnicas tradicionales</p>
+        </div>
+    </div>
+
+    <div class="materia-card">
+        <img src="modeladoavanzado.jpg" alt="Modeladoavanzado" class="materia-img">
+        <div class="materia-info">
+            <h2>Modelado 3D avanzado</h2>
+            <p>Unidad 2 • Escultura digital</p>
+        </div>
+    </div>
+
+    <div class="materia-card">
+        <img src="fotocreativa.jpg" alt="fotocreativa" class="materia-img">
+        <div class="materia-info">
+            <h2>Fotografía Creativa</h2>
+            <p>Unidad 3 • Estética visual</p>
+        </div>
+    </div>
+
+</div>
+<button class="dropbtnpar" onclick="toggleMaterias('sem5')" style="width: 700px; height: 40px;">Semestre 5</button>
+	<div id="sem5" class="materias">
+
+    <div class="materia-card">
+        <img src="animacion3d.jpg" alt="Animacion3d" class="materia-img">
+        <div class="materia-info">
+            <h2>Animación 3D</h2>
+            <p>Unidad 1 • Motion y rigging</p>
+        </div>
+    </div>
+
+    <div class="materia-card">
+        <img src="disenosonoro.png" alt="Sonoro" class="materia-img">
+        <div class="materia-info">
+            <h2>Diseño Sonoro</h2>
+            <p>Unidad 2 • Edición de audio</p>
+        </div>
+    </div>
+
+    <div class="materia-card">
+        <img src="editorial.jpg" alt="Editorial" class="materia-img">
+        <div class="materia-info">
+            <h2>Diseño Editorial</h2>
+            <p>Unidad 3 • Maquetación avanzada</p>
+        </div>
+    </div>
+
+</div>
+<button class="dropbtnpar" onclick="toggleMaterias('sem6')" style="width: 700px; height: 40px;">Semestre 6</button>
+	<div id="sem6" class="materias">
+
+    <div class="materia-card">
+        <img src="render.jpg" alt="render" class="materia-img">
+        <div class="materia-info">
+            <h2>Render y Postproducción</h2>
+            <p>Unidad 1 • Técnicas de iluminación</p>
+        </div>
+    </div>
+
+    <div class="materia-card">
+        <img src="desarrolloweb.jpg" alt="desarrollo web" class="materia-img">
+        <div class="materia-info">
+            <h2>Desarrollo Web Creativo</h2>
+            <p>Unidad 2 • Interfaces y animaciones</p>
+        </div>
+    </div>
+
+    <div class="materia-card">
+        <img src="produccionmultimedia.jpg" alt="ProduccionMultimedia" class="materia-img">
+        <div class="materia-info">
+            <h2>Producción Multimedia</h2>
+            <p>Unidad 3 • Gestión de proyectos</p>
+        </div>
+    </div>
+
+</div>
+<button class="dropbtnpar" onclick="toggleMaterias('sem7')" style="width: 700px; height: 40px;">Semestre 7</button>
+	<div id="sem7" class="materias">
+		
+	    <div class="materia-card">
+        <img src="timing.jpg" alt="Timing" class="materia-img">
+        <div class="materia-info">
+            <h2>Timing</h2>
+            <p>Unidad 1 • Diseño en Movimiento</p>
+        </div>
+    </div>
+		
+		<div class="materia-card">
+        <img src="blender.jpg" alt="Guiones" class="materia-img">
+        <div class="materia-info">
+            <h2>Blender</h2>
+            <p>Unidad 2 • Modelado</p>
+        </div>
+    </div>
+		
+		<div class="materia-card">
+        <img src="programacion.jpg" alt="Programacion" class="materia-img">
+        <div class="materia-info">
+            <h2>Programación</h2>
+            <p>Unidad 3 • Programación Web</p>
+        </div>
+    </div>
+		
+	</div>
+
+    
+</main>
+
+
+	
+    <div class="footer">
+        <p id="footer">© Universidad del Valle de México </p>
+    </div>
+
+        <!--	JAVASCIPT PARA EL BOTÓN DE MENÚ-->
+
+<script>
+    const btn = document.getElementById("btn-semestres");
+    const menu = document.getElementById("menu-semestres");
+
+    btn.addEventListener("click", () => {
+        menu.classList.toggle("show");
+    });
+    document.addEventListener("click", (e) => {
+        if (!btn.contains(e.target) && !menu.contains(e.target)) {
+            menu.classList.remove("show");
+        }
+    });
+
+	
+	
+function toggleMaterias(id) {
+    const box = document.getElementById(id);
+
+    box.style.display = (box.style.display === "block")
+        ? "none"
+        : "block";
+}
+</script>
+</body>
+</html>

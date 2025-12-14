@@ -1,0 +1,130 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Página Perfil</title>
+	<link rel="stylesheet" href="ESTILOS WIKI.css">
+</head>
+	<style>
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap');
+</style>
+	
+
+<body>
+	
+<!--	Aquí comienza header NO SE MUEVE-->
+<header class="header">
+    
+	<!--	LOGO-->
+    <div class="Logo">
+        <img src="Logo.png" alt="" width="120px">
+</div>
+	
+	<!--	MENÚ-->
+	
+<div class="elementos-menu">	
+   <div barra> 
+	  
+	   <!--	SECCIONES INICIO - MENÚ - SEMESTRES-->
+	   <nav class="navegacion">
+    <ul class="lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Pantalla Menu.html">Menú general</a></li>
+		
+			   <!--	BOTON DROPDOWN-->
+ 
+            <li class="dropdown">
+            <button class="dropbtn" id="btn-semestres">Semestres</button>
+            <ul class="dropdown-content" id="menu-semestres">
+                <li><a href="Pantalla Menu.html">Asignaturas</a></li>
+                <li><a href="Contenidos Semestre.html">Temas</a></li>
+            </ul>
+            </li>
+    </ul>
+         </nav>
+    </div>
+	
+	
+    <div class="menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+             <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+        </svg>
+    </div>
+
+    <div class="perfil">
+        <a href="Perfil.html">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30px" height="30" fill="currentColor" class="bi bi-person-circle" viewBox="0 0 16 16">
+            <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+            <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+         </svg>
+         </a>
+   </div> 
+	
+	</div>
+</header>
+	
+	<!--	SECCION PERFIL    -->
+	
+<main class="container">
+	<div class="TODOOOO"> 
+	<h1> Perfil </h1>
+	<img src="person-circle.svg" alt="" width="300px">
+	
+	<div class="Nombre">
+		<h3> Nombre </h3>
+		<p> Correo </p>
+	</div>
+	
+	<div class="informacion">
+<div class="carrera">
+		<h4>Carrera</h4>
+		<h5> LIC EN DISEÑO MULTIMEDIA </h5>
+</div>
+	
+<div class="fila">
+
+    <div>
+        <h4>Matrícula</h4>
+        <p>1701XXXXX</p>
+    </div>
+
+    <div>
+        <h4>Semestre</h4>
+        <p>SÉPTIMO</p>
+    </div>
+	
+	</div>
+
+</div>
+	
+	<div class="cerrar">
+		<button class="boton_semestres" id="boton-semestres"><a href=# style="text-decoration: none; color: white">Cerrar Sesión</a></button>
+	</div>
+	
+	</div>
+		
+	</main>
+	
+	
+    <div class="footer">
+        <p id="footer">© Universidad del Valle de México </p>
+    </div>
+
+
+	<!--	JAVASCIPT PARA EL BOTÓN DE MENÚ-->
+
+<script>
+    const btn = document.getElementById("btn-semestres");
+    const menu = document.getElementById("menu-semestres");
+
+    btn.addEventListener("click", () => {
+        menu.classList.toggle("show");
+    });
+    document.addEventListener("click", (e) => {
+        if (!btn.contains(e.target) && !menu.contains(e.target)) {
+            menu.classList.remove("show");
+        }
+    });
+</script>
+</body>
+</html>

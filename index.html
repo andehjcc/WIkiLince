@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki UVM</title>
+    <link rel="stylesheet" href="ESTILOS WIKI.css">
+</head>
+	<style>
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap');
+</style>
+	
+	
+<body>
+
+<!--	Aquí comienza header NO SE MUEVE-->
+<header class="header">
+    
+	<!--	LOGO-->
+    <div class="Logo">
+        <img src="Logo.png" alt="" width="120px">
+</div>
+	
+	<!--	MENÚ-->
+	
+<div class="elementos-menu">	
+   <div barra> 
+	  
+	   <!--	SECCIONES INICIO - MENÚ - SEMESTRES-->
+	   <nav class="navegacion">
+    <ul class="lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Pantalla Menu.html">Menú general</a></li>
+		
+			   <!--	BOTON DROPDOWN-->
+ 
+            <li class="dropdown">
+            <button class="dropbtn" id="btn-semestres">Semestres</button>
+            <ul class="dropdown-content" id="menu-semestres">
+                <li><a href="Pantalla Menu.html">Asignaturas</a></li>
+                <li><a href="Contenidos Semestre.html">Temas</a></li>
+            </ul>
+            </li>
+    </ul>
+         </nav>
+    </div>
+	
+	
+    <div class="menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+             <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+        </svg>
+    </div>
+
+    <div class="perfil">
+        <a href="Perfil.html">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30px" height="30" fill="currentColor" class="bi bi-person-circle" viewBox="0 0 16 16">
+            <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+            <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+         </svg>
+         </a>
+  
+   </div> 
+	
+	</div>
+</header>
+
+
+<!--	AQUÍ COMIENZZA TODO EL CONTENIDO-->
+    
+	<div class="TODOOOO"> 
+     <div class="intro">
+    <h1>¡BIENVENIDO!</h1>
+    <p class="texto-bienvenida">Estimados compañer@s, es de enorme agrado brindarles esta wiki que les facilitará temas relacionados con asignaturas que cursarán a lo largo de la carrera. Esperamos que este medio sea de total utilidad para ustedes. </p>
+    <h3>¡Disfrútenla!</h3>
+    </div> 
+    
+    <div class="explorar">
+        <img src="lince.png" alt="lince" width="300px">
+		
+		<div class="explorar-semestres">
+			<div class="texto-explora"><h2>Explora los semestres</h2></div>
+            <button class="boton_semestres" id="boton-semestres"><a href="Contenidos Semestre.html" style="text-decoration: none; color: white">Explorar</a></button>
+        </div>
+    </div>
+
+    <div class="destacados">
+        <h4>TEMA DESTACADO</h4>
+	<div class="contenidos_tema">
+        <img src="Diseno UX.jpg" alt="UX" width="310px" height="203px" style="padding-left: px;border-radius: 40px">
+		<div class="secciones">
+        <h2>DISEÑO UX | UI</h2>
+			<hr>
+        <h3>Princ y Prac del diseño interactivo II</h3>
+        <p>7° semestres</p></div>
+    </div>
+		 
+</div></div>
+	
+    <div class="footer">
+        <p id="footer">© Universidad del Valle de México </p>
+    </div>
+
+
+	
+	
+<!--	JAVASCIPT PARA EL BOTÓN DE MENÚ-->
+
+<script>
+    const btn = document.getElementById("btn-semestres");
+    const menu = document.getElementById("menu-semestres");
+
+    btn.addEventListener("click", () => {
+        menu.classList.toggle("show");
+    });
+    document.addEventListener("click", (e) => {
+        if (!btn.contains(e.target) && !menu.contains(e.target)) {
+            menu.classList.remove("show");
+        }
+    });
+</script>
+
+</body>
+</html>
